@@ -1,0 +1,57 @@
+CREATE TABLE course (
+   Id INT NOT NULL AUTO_INCREMENT,
+   CNAME VARCHAR(255) NOT NULL,
+   COST VARCHAR(255) NOT NULL,
+   PRIMARY KEY (Id)
+);
+
+Mysql query to create fees_details table
+----------------------------------------
+
+CREATE TABLE fees_details (
+  reciept_no  INT ,
+  student_name  VARCHAR(255),
+    roll_no VARCHAR(255),
+   payment_mode  VARCHAR(255),
+cheque_no  VARCHAR(255),
+bank_name  VARCHAR(255),
+dd_no  VARCHAR(255),
+course_name  VARCHAR(255),
+gstin  VARCHAR(255),
+total_amount  FLOAT,
+date  DATE,
+amount   FLOAT,
+cgst  FLOAT,
+sgst FLOAT,
+total_in_words VARCHAR(255),
+remark VARCHAR(255),
+year1 INT,
+year2 INT,
+PRIMARY KEY (reciept_no)
+);
+
+
+course table query for mysql database
+==========================================
+
+CREATE TABLE course (
+   Id INT NOT NULL AUTO_INCREMENT,
+   CNAME VARCHAR(255) NOT NULL,
+   COST VARCHAR(255)NOT NULL,
+   PRIMARY KEY (Id)
+);
+
+printing code
+======================================================
+ SimpleDateFormat Date_Format = new SimpleDateFormat("YYYY-MM-dd"); 
+        String datefrom=  Date_Format.format(dateChooser_from.getDate());
+      String dateto=  Date_Format.format(dateChooser_to.getDate());
+       
+        MessageFormat header=new MessageFormat("Report From "+datefrom+" To " +dateto);
+MessageFormat footer=new MessageFormat("page{0,number,integer}");
+        try {
+            tbl_feesDetails.print(JTable.PrintMode.FIT_WIDTH, header, footer);
+            
+        } catch (Exception e) {
+            e.getMessage();
+        } 
